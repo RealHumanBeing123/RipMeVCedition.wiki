@@ -8,13 +8,13 @@ Cloudflare or bot protection (403): Flickr, hentai-img-xxx, Newgrounds, SpankBan
 
 Server error (5xx): FapDungeon, view-comic (Cloudflare error 525) and Yuvutu, so these sites are broken on their end.
 
-Down or unreachable: Baraag, Coomer, Fuskator, Motherless, Nfsfw, Smutty, Zizki, 2dgalleries, Pichunter, Porncomixinfo and most of Xhamster (410 or timeouts). FapDungeon is also in this group, and Erome returns 410 for some albums.
+Down or unreachable (11): Baraag, Coomer, Fuskator, Motherless, Nfsfw, Smutty, Zizki, 2dgalleries, Porncomixinfo and most of Xhamster (410 or timeouts). FapDungeon is also in this group, and Erome returns 410 for some albums.
 
 Login needed: Hentai-Foundry, and Gelbooru's API.
 
 Timed out after 150 seconds: E621 (3 tests) and Imagebam.
 
-Closed: Bato says "THIS WEBSITE HAS BEEN CLOSED."
+Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED," and Tapas has ended their service.
 
 Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
 
@@ -38,7 +38,7 @@ Test cleanup bug: a cleanup step crashed with a "dir is null" error and hid the 
 
 Left alone for now:
 
-Rippers whose pages changed (21): Mastodon, Pawoo, Thechive, Tapastic, Furaffinity scraps, Cfake, Vidble and others show "No images found".
+Rippers whose pages changed (3): Furaffinity scraps, Vidble and others show "No images found".
 
 Broken data lookups: Mangadex, Photobucket and 500px get HTML where they expect data.
 
@@ -46,6 +46,6 @@ Login required: Sankaku and Deviantart.
 
 Needs your key: Rule34 needs an API key and user ID from your Rule34 account.
 
-Unclear: the Tumblr, Vk and Danbooru "failed to download a file" tests.
+Unclear: Vk and Danbooru "failed to download a file" tests.
 
 Unexplained failures: the Nhentai tag-blacklist test fails with an unexplained null, and the YouPorn ripper gets an "Index 0 out of bounds" error.
