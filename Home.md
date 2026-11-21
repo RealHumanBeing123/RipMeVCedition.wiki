@@ -4,7 +4,7 @@ Sites that don't work right now (you can use ```check-sites.bat``` to see which 
 
 ## Sites blocking or are unreachable (not fixable in the code)
 
-Cloudflare or bot protection (403): Flickr, hentai-img-xxx, Newgrounds, SpankBang and VSCO (Browser cookie import is the only thing that can help, and only for sites you are logged in to.)
+Cloudflare or bot protection (403): Flickr, hentai-img-xxx, Newgrounds, SpankBang and VSCO (Browser cookie import is the only thing that can help, and only for sites you are logged in to).
 
 Server error (5xx): FapDungeon, view-comic (Cloudflare error 525) and Yuvutu, so these sites are broken on their end.
 
@@ -20,7 +20,7 @@ Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Porn
 
 Imgur's API returns 404, probably because Imgur blocks your region.
 
-The Reddit .json pages and Redgifs search also return 404 without being logged in. You said Reddit is already fixed, so I left it.
+The Reddit .json pages and Redgifs search also return 404 without being logged in.
 
 Twitter/X: all four tests fail because X refuses the old developer API. Instagram fails for the same kind of reason, because it changed its website.
 
