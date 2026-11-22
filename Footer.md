@@ -1,0 +1,1 @@
+Almost all of this stuff is NSFW, and I regret taking on this project because of that. I just wanted to download meme videos from reddit to share with friends and this is what it's become.
