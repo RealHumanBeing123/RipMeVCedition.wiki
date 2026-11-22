@@ -14,13 +14,11 @@ Login needed: Hentai-Foundry, and Gelbooru's API.
 
 Timed out after 150 seconds: E621 (3 tests) and Imagebam.
 
-Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED," and Tapas has ended their service.
+Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED," and Tapas has ended their service (you can still download things from Tapas).
 
 Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
 
 Imgur's API returns 404, probably because Imgur blocks your region.
-
-The Reddit .json pages and Redgifs search also return 404 without being logged in.
 
 Twitter/X: all four tests fail because X refuses the old developer API. Instagram fails for the same kind of reason, because it changed its website.
 
@@ -38,7 +36,7 @@ Test cleanup bug: a cleanup step crashed with a "dir is null" error and hid the 
 
 Left alone for now:
 
-Rippers whose pages changed (3): Furaffinity scraps, Vidble and others show "No images found".
+Rippers whose pages changed (3): Furaffinity scrap shows a z "No images found".
 
 Broken data lookups: Mangadex, Photobucket and 500px get HTML where they expect data.
 
