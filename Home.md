@@ -14,7 +14,7 @@ Login needed: Hentai-Foundry, and Gelbooru's API.
 
 Timed out after 150 seconds: E621 (3 tests) and Imagebam.
 
-Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED," and Tapas has ended their service (you can still download things from Tapas).
+Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSE."
 
 Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
 
@@ -36,13 +36,11 @@ Test cleanup bug: a cleanup step crashed with a "dir is null" error and hid the 
 
 Left alone for now:
 
-Rippers whose pages changed (3): Furaffinity scrap shows a "No images found".
+Rippers whose pages changed (3): FurAffinity scrap shows a "No images found" (another one of many sites that I don't have an account for).
 
-Broken data lookups: Mangadex, Photobucket and 500px get HTML where they expect data.
+Login required: Sankaku (both the original and new versions of the website don't work currently).
 
-Login required: Sankaku.
-
-Needs your API key: Rule34, twitter, tumblr, and instagram needs an API key and user ID from your accounts.
+Needs your API key: Rule34, twitter, tumblr (included my own), and instagram needs an API key and user ID from your accounts.
 
 Unclear: Vk "failed to download a file" tests.
 
