@@ -1,10 +1,10 @@
 These are the sites that currently work, that I myself have tested:
 
-mgur
+- imgur (single images and albums)
 - twitter (needs an API key)
 - tumblr (needs an API key)
 - instagram (needs an API key)
-- flickr
+- flickr (profiles only)
 - photobucket (only shared links)
 - 500px (single images & galleries)
 - danbooru (can do single images and entire tags)
@@ -15,3 +15,7 @@ mgur
 - deviantart (can only download single images and the first 10 in a gallery)
 - nhentai
 - doujiva (albums and series links)
+- 4chan (threads only)
+- gelbooru.com (tags and single posts)
+- kemono.cr (profile only)
+- coomer.st (profile only)
