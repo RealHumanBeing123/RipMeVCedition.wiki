@@ -38,13 +38,11 @@ Left alone for now:
 
 Rippers whose pages changed (3): FurAffinity scrap shows a "No images found" (another one of many sites that I don't have an account for).
 
-Login required: Sankaku (both the original and new versions of the website don't work currently).
+Login required: Sankaku (both the original and new versions of the website work currently).
 
 Needs your API key: Rule34, twitter, tumblr (included my own), and instagram needs an API key and user ID from your accounts.
 
 Unclear: Vk "failed to download a file" tests.
-
-Unexplained failures: the Nhentai tag-blacklist test fails with an unexplained null, and the YouPorn ripper gets an "Index 0 out of bounds" error.
 
 ## Testing
 
