@@ -34,10 +34,6 @@ Needs your API key: Rule34, twitter, tumblr (included my own), and instagram nee
 
 Unclear: Vk "failed to download a file" tests.
 
-## Testing
-
-You can use ```check-sites.bat``` to see which of these fail in the current tests. If you have the log saving enabled, then you can send me your logs for things that don't work along with a saved .htm file of the page itself so I can try to fix it. If it's javascript related, then try to somehow save the .htm before the javascript runs to make it easier for me thanks.
-
 ## Sites that work:
 
 - imgur (single images and albums)
@@ -49,14 +45,19 @@ You can use ```check-sites.bat``` to see which of these fail in the current test
 - 500px (single images & galleries)
 - danbooru (can do single images and entire tags)
 - mastadon (profiles and posts)
-- sankaku (original forum website but can only do threads)
-- sankaku (second version of the site that does AI image gen)
+- [sankaku](https://forum.sankakucomplex.com/) (original forum website but can only do threads)
+- [sankaku](https://sankaku.app/) (second version of the site that does AI image gen)
 - reddit (uses browser cookies)
 - deviantart (can only download single images and the first 10 in a gallery)
-- nhentai
+- nhentai.net
+- manganato.gg (series and chapters0
 - erome
-- doujiva (albums and series links)
-- 4chan (threads only)
+- doujiva.com (albums and series links)
+- 4chan.org (threads only)
 - gelbooru.com (tags and single posts)
 - kemono.cr (only posts & the previews are the fall back if the full size doesn't load for whatever reason)
 - coomer.st (only posts & the previews are the fall back if the full size doesn't load for whatever reason)
+
+## Testing
+
+You can use ```check-sites.bat``` to see which of these fail in the current tests. If you have the log saving enabled, then you can send me your logs for things that don't work along with a saved .htm file of the page itself so I can try to fix it. If it's javascript related, then try to somehow save the .htm before the javascript runs to make it easier for me thanks.
