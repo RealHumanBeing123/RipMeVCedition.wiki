@@ -1,3 +1,5 @@
+Welcome to RipMe VC Edition's wiki. 
+
 ## Sites that don't work:
 
 Cloudflare or bot protection (403): Flickr, hentai-img-xxx, Newgrounds, SpankBang and VSCO (Browser cookie import is the only thing that can help, and only for sites you are logged in to).
@@ -58,6 +60,7 @@ Unclear: Vk "failed to download a file" tests.
 - kemono.cr (only posts & the previews are the fall back if the full size doesn't load [site doesn't allow fullsize images as of 2026])
 - coomer.st (only posts & the previews are the fall back if the full size doesn't load [site doesn't allow fullsize images as of 2026])
 - pawchive.pw (only posts & the previews are the fall back if the full size doesn't load for whatever reason [site currently allows fullsize images])
+- babepedia.com (profiles and posts)
 
 ## Testing
 
