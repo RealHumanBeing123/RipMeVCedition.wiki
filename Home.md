@@ -1,0 +1,63 @@
+## Sites that don't work right now:
+
+## Sites blocking or are unreachable (not fixable in the code)
+
+Cloudflare or bot protection (403): Flickr, hentai-img-xxx, Newgrounds, SpankBang and VSCO (Browser cookie import is the only thing that can help, and only for sites you are logged in to).
+
+Server error (5xx): FapDungeon, view-comic (Cloudflare error 525) and Yuvutu, so these sites are broken on their end.
+
+Down or unreachable (11): Baraag, Fuskator, Motherless, Nfsfw, Smutty, Zizki, 2dgalleries, Porncomixinfo and most of Xhamster (410 or timeouts). FapDungeon is also in this group, and Erome returns 410 for some albums.
+
+Login needed: Hentai-Foundry, and Gelbooru's API.
+
+Timed out after 150 seconds: E621 (3 tests) and Imagebam.
+
+Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSE."
+
+Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
+
+Twitter/X: all four tests fail because X refuses the old developer API. Instagram fails for the same kind of reason, because it changed its website.
+
+## Might work:
+
+Webtoons: URLs with categories like super-hero were rejected.
+
+GirlsOfDesire: the link pattern could never match, so every gallery link failed.
+
+Myhentaigallery: image addresses containing spaces caused "Illegal character in path". I fixed this for every ripper that downloads from a web page.
+
+Xlecx and Xcartx: they now accept the .com, .org and .one addresses, since the site moved to xlecx.one.
+
+Test cleanup bug: a cleanup step crashed with a "dir is null" error and hid the real error for ArtStation, Artstn, Chevereto and Hitomi.
+
+Rippers whose pages changed (3): FurAffinity scrap shows a "No images found" (another one of many sites that I don't have an account for).
+
+Needs your API key: Rule34, twitter, tumblr (included my own), and instagram needs an API key and user ID from your accounts.
+
+Unclear: Vk "failed to download a file" tests.
+
+## Testing
+
+You can use ```check-sites.bat``` to see which of these fail in the current tests. If you have the log saving enabled, then you can send me your logs for things that don't work along with a saved .htm file of the page itself so I can try to fix it. If it's javascript related, then try to somehow save the .htm before the javascript runs to make it easier for me thanks.
+
+## These are the sites that currently work, that I myself have tested:
+
+- imgur (single images and albums)
+- twitter (needs an API key)
+- tumblr (needs an API key)
+- instagram (needs an API key)
+- flickr (profiles only)
+- photobucket (only shared links)
+- 500px (single images & galleries)
+- danbooru (can do single images and entire tags)
+- mastadon (profiles and posts)
+- sankaku (original forum website but can only do threads)
+- sankaku (second version of the site that does AI image gen)
+- reddit (uses browser cookies)
+- deviantart (can only download single images and the first 10 in a gallery)
+- nhentai
+- doujiva (albums and series links)
+- 4chan (threads only)
+- gelbooru.com (tags and single posts)
+- kemono.cr (only posts & the previews are the fall back if the full size doesn't load for whatever reason)
+- coomer.st (only posts & the previews are the fall back if the full size doesn't load for whatever reason)
