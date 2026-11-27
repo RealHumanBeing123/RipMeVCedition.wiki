@@ -1,5 +1,3 @@
-Welcome to the RipMeVCedition wiki!
-
 Sites that don't work right now:
 
 ## Sites blocking or are unreachable (not fixable in the code)
@@ -34,11 +32,9 @@ Xlecx and Xcartx: they now accept the .com, .org and .one addresses, since the s
 
 Test cleanup bug: a cleanup step crashed with a "dir is null" error and hid the real error for ArtStation, Artstn, Chevereto and Hitomi. Their next run will show why they actually fail.
 
-Left alone for now:
+Might work:
 
 Rippers whose pages changed (3): FurAffinity scrap shows a "No images found" (another one of many sites that I don't have an account for).
-
-Login required: Sankaku (both the original and new versions of the website work currently).
 
 Needs your API key: Rule34, twitter, tumblr (included my own), and instagram needs an API key and user ID from your accounts.
 
