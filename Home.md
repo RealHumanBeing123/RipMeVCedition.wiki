@@ -1,6 +1,4 @@
-## Sites that don't work right now:
-
-## Sites blocking or are unreachable (not fixable in the code)
+## Sites that don't work:
 
 Cloudflare or bot protection (403): Flickr, hentai-img-xxx, Newgrounds, SpankBang and VSCO (Browser cookie import is the only thing that can help, and only for sites you are logged in to).
 
@@ -40,7 +38,7 @@ Unclear: Vk "failed to download a file" tests.
 
 You can use ```check-sites.bat``` to see which of these fail in the current tests. If you have the log saving enabled, then you can send me your logs for things that don't work along with a saved .htm file of the page itself so I can try to fix it. If it's javascript related, then try to somehow save the .htm before the javascript runs to make it easier for me thanks.
 
-## These are the sites that currently work, that I myself have tested:
+## Sites that work:
 
 - imgur (single images and albums)
 - twitter (needs an API key)
@@ -56,6 +54,7 @@ You can use ```check-sites.bat``` to see which of these fail in the current test
 - reddit (uses browser cookies)
 - deviantart (can only download single images and the first 10 in a gallery)
 - nhentai
+- erome
 - doujiva (albums and series links)
 - 4chan (threads only)
 - gelbooru.com (tags and single posts)
