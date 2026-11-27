@@ -55,8 +55,8 @@ Unclear: Vk "failed to download a file" tests.
 - doujiva.com (albums and series links)
 - 4chan.org (threads only)
 - gelbooru.com (tags and single posts)
-- kemono.cr (only posts & the previews are the fall back if the full size doesn't load for whatever reason [site doesn't allow fullsize images as of 2026])
-- coomer.st (only posts & the previews are the fall back if the full size doesn't load for whatever reason [site doesn't allow fullsize images as of 2026])
+- kemono.cr (only posts & the previews are the fall back if the full size doesn't load [site doesn't allow fullsize images as of 2026])
+- coomer.st (only posts & the previews are the fall back if the full size doesn't load [site doesn't allow fullsize images as of 2026])
 - pawchive.pw (only posts & the previews are the fall back if the full size doesn't load for whatever reason [site currently allows fullsize images])
 
 ## Testing
