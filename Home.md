@@ -61,6 +61,7 @@ Unclear: Vk "failed to download a file" tests.
 - coomer.st (only posts & the previews are the fall back if the full size doesn't load [site doesn't allow fullsize images as of 2026])
 - pawchive.pw (only posts & the previews are the fall back if the full size doesn't load for whatever reason [site currently allows fullsize images])
 - babepedia.com (profiles and posts)
+- balbums.st/bunkr.cr (single images & galleries [it will try not to overload their servers so it doesn't get cutoff/rate limited])
 
 ## Testing
 
