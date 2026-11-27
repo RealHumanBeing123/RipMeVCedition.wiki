@@ -17,5 +17,5 @@ These are the sites that currently work, that I myself have tested:
 - doujiva (albums and series links)
 - 4chan (threads only)
 - gelbooru.com (tags and single posts)
-- kemono.cr (profile only)
-- coomer.st (profile only)
+- kemono.cr (only posts & the previews are the fall back if the full size doesn't load for whatever reason)
+- coomer.st (only posts & the previews are the fall back if the full size doesn't load for whatever reason)
