@@ -66,6 +66,7 @@ Unclear: Vk "failed to download a file" tests.
 - thefap.net (profile and single images)
 - leakgallery.com (profile & single posts, but images only due to the website blocking video downloads specifically)
 - picazor.com (profile & single posts, but images only due to the website blocking video downloads specifically)
+- reddxxx.com (community links + single image/video links)
 
 ## Testing
 
