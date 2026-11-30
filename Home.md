@@ -12,7 +12,7 @@ Login needed: Hentai-Foundry, and Gelbooru's API.
 
 Timed out after 150 seconds: E621 (3 tests) and Imagebam.
 
-Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSE."
+Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED."
 
 Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
 
@@ -68,6 +68,7 @@ Unclear: Vk "failed to download a file" tests.
 - picazor.com (profile & single posts, but images only due to the website blocking video downloads specifically)
 - reddxxx.com (community links + single image/video links)
 - hotleaks.tv (profile & single posts, but images only due to the website blocking video downloads specifically)
+- borntobefuck.com (single videos only, blocked during profile downloads)
 
 ## Testing
 
