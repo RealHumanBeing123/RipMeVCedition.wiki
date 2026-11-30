@@ -51,8 +51,9 @@ Unclear: Vk "failed to download a file" tests.
 - [sankaku](https://sankaku.app/) (second version of the site that does AI image gen)
 - reddit (uses browser cookies)
 - deviantart (can only download single images and the first 10 in a gallery)
+- mangagoku.com (series+chapters)
+- manganato.gg (series and chapters)
 - nhentai.net
-- manganato.gg (series and chapters0
 - erome
 - doujiva.com (albums and series links)
 - 4chan.org (threads only)
@@ -68,12 +69,12 @@ Unclear: Vk "failed to download a file" tests.
 - picazor.com (profile & single posts, but images only due to the website blocking video downloads specifically)
 - reddxxx.com (community links + single image/video links)
 - hotleaks.tv (profile & single posts, but images only due to the website blocking video downloads specifically)
-- borntobefuck.com (single videos only in highest quality, profile downloads blocked)
+- borntobefuck.com (single videos only in the highest quality, profile downloads blocked)
 - pornerome.com (profiles and posts)
 - xxxcoomer.com (profiles and posts)
 - coomerfans.com (profiles and posts) 
 - onlyfaphouse.com (profiles and posts)
-- xmegadrive.com (video links only and in highest quality)
+- xmegadrive.com (video links only and in the highest quality)
 
 ## Testing
 
