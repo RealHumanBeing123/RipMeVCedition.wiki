@@ -68,8 +68,13 @@ Unclear: Vk "failed to download a file" tests.
 - picazor.com (profile & single posts, but images only due to the website blocking video downloads specifically)
 - reddxxx.com (community links + single image/video links)
 - hotleaks.tv (profile & single posts, but images only due to the website blocking video downloads specifically)
-- borntobefuck.com (single videos only, blocked during profile downloads)
+- borntobefuck.com (single videos only in highest quality, profile downloads blocked)
+- pornerome.com (profiles and posts)
+- xxxcoomer.com (profiles and posts)
+- coomerfans.com (profiles and posts) 
+- onlyfaphouse.com (profiles and posts)
+- xmegadrive.com (video links only and in highest quality)
 
 ## Testing
 
-You can use ```check-sites.bat``` to see which of these fail in the current tests. If you have the log saving enabled, then you can send me your logs for things that don't work along with a saved .htm file of the page itself so I can try to fix it. If it's javascript related, then try to somehow save the .htm before the javascript runs to make it easier for me thanks.
+You can use ```check-sites.bat``` to see which of these websites fail in the current tests. If you have the log saving enabled, then you can send me your logs for things that don't work along with a saved .htm file of the page itself so I can try to fix it. If it's javascript related, then try to somehow save the .htm before the javascript runs to make it easier for me thanks. You can also open the network tab and give me the request/response after you either filter for ```API``` or ```graphql``` and do copy all on the information in that. 
