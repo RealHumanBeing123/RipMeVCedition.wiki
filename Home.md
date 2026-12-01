@@ -8,7 +8,7 @@ Server error (5xx): FapDungeon, view-comic (Cloudflare error 525) and Yuvutu, so
 
 Down or unreachable (11): Baraag, Fuskator, Motherless, Nfsfw, Smutty, Zizki, 2dgalleries, Porncomixinfo and most of Xhamster (410 or timeouts). FapDungeon is also in this group, and Erome returns 410 for some albums.
 
-Login needed: Hentai-Foundry, and Gelbooru's API.
+Login needed: Hentai-Foundry
 
 Timed out after 150 seconds: E621 (3 tests) and Imagebam.
 
@@ -16,15 +16,7 @@ Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED."
 
 Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
 
-Twitter/X: all four tests fail because X refuses the old developer API. Instagram fails for the same kind of reason, because it changed its website.
-
 ## Might work:
-
-GirlsOfDesire: the link pattern could never match, so every gallery link failed.
-
-Myhentaigallery: image addresses containing spaces caused "Illegal character in path". I fixed this for every ripper that downloads from a web page.
-
-Xlecx and Xcartx: they now accept the .com, .org and .one addresses, since the site moved to xlecx.one.
 
 Test cleanup bug: a cleanup step crashed with a "dir is null" error and hid the real error for ArtStation, Artstn, Chevereto and Hitomi.
 
@@ -45,6 +37,7 @@ Unclear: Vk "failed to download a file" tests.
 - 500px (single images & galleries)
 - danbooru (can do single images and entire tags)
 - mastadon (profiles and posts)
+- tapas (chapter links only)
 - [sankaku](https://forum.sankakucomplex.com/) (original forum website but can only do threads)
 - [sankaku](https://sankaku.app/) (second version of the site that does AI image gen)
 - reddit (uses browser cookies)
@@ -76,8 +69,17 @@ Unclear: Vk "failed to download a file" tests.
 - coomerfans.com (profiles and posts) 
 - onlyfaphouse.com (profiles and posts)
 - xmegadrive.com (video links only and in the highest quality)
+- Xlecx
+- Myhentaigallery
 
 Note: The ripper might be slow to start because it has to find all of the chapters for a series first, and then it starts downloading things.
+
+## Removed support
+
+GirlsOfDesire: Each link goes to a completely different website so a ripper has to be made for dozens if not hundreds of different websites.
+XcartX: Merged with xlecx
+Bato: Shut down
+Tapas: End of service, website is shutting down in March of 2027.
 
 ## Testing
 
