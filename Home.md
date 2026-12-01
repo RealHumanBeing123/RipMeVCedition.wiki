@@ -20,8 +20,6 @@ Twitter/X: all four tests fail because X refuses the old developer API. Instagra
 
 ## Might work:
 
-Webtoons: URLs with categories like super-hero were rejected.
-
 GirlsOfDesire: the link pattern could never match, so every gallery link failed.
 
 Myhentaigallery: image addresses containing spaces caused "Illegal character in path". I fixed this for every ripper that downloads from a web page.
@@ -52,7 +50,10 @@ Unclear: Vk "failed to download a file" tests.
 - reddit (uses browser cookies)
 - deviantart (can only download single images and the first 10 in a gallery)
 - mangagoku.com (series+chapters)
-- manganato.gg (series and chapters)
+- manganato.gg (series+chapters)
+- mangasushi.org (series+chapters)
+- webtoons.com (series+chapters)
+- weebcentral.com (series+chapters)
 - nhentai.net
 - erome
 - doujiva.com (albums and series links)
@@ -75,6 +76,8 @@ Unclear: Vk "failed to download a file" tests.
 - coomerfans.com (profiles and posts) 
 - onlyfaphouse.com (profiles and posts)
 - xmegadrive.com (video links only and in the highest quality)
+
+Note: The ripper might be slow to start because it has to find all of the chapters for a series first, and then it starts downloading things.
 
 ## Testing
 
