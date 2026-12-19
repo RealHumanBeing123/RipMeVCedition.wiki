@@ -71,6 +71,7 @@ Unclear: Vk "failed to download a file" tests.
 - xmegadrive.com (video links only and in the highest quality)
 - Xlecx
 - Myhentaigallery
+- hitomi.la (also accepts non-Latin characters in the URL)
 
 Note: The ripper might be slow to start because it has to find all of the chapters for a series first, and then it starts downloading things.
 
