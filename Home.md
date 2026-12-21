@@ -42,6 +42,7 @@ Unclear: Vk "failed to download a file" tests.
 - tonarinoyj.jp (chapters only)
 - gangnaonline.com (chapters only)
 - ganma.jp (chapters only)
+- comic-walker.com (chapters only)
 - [sankaku](https://forum.sankakucomplex.com/) (original forum website but can only do threads)
 - [sankaku](https://sankaku.app/) (second version of the site that does AI image gen)
 - reddit (uses browser cookies)
