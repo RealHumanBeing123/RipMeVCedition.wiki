@@ -77,7 +77,7 @@ Unclear: Vk "failed to download a file" tests.
 - Myhentaigallery
 - hitomi.la (also accepts non-Latin characters in the URL)
 
-Note: The ripper might be slow to start because it has to find all of the chapters for a series first, and then it starts downloading things.
+Note: For manga, manhua, and manhwa websites the ripper might be slow to start because it has to find all of the chapters for a series first, and then it starts downloading things. The websites that say chapters only means that you cannot download the entire series, only whatever chapter(s) are currently available for free (always the newest one and usually the first 3 or 5).
 
 ## Removed support
 
