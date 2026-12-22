@@ -10,9 +10,9 @@ Down or unreachable (11): Baraag, Fuskator, Motherless, Nfsfw, Smutty, Zizki, 2d
 
 Login needed: Hentai-Foundry
 
-Timed out after 150 seconds: E621 (3 tests) and Imagebam.
+Timed out after 150 seconds (2): Imagebam.
 
-Closed/EoS (2): Bato says "THIS WEBSITE HAS BEEN CLOSED."
+Closed/EoS (1): Bato says "THIS WEBSITE HAS BEEN CLOSED."
 
 Dead sample links (404): Jagodibuja, Myhentaicomics, Tsumino, Shesfreaky, a Pornhub video, and the Delve and Konrad Okonski comics.
 
