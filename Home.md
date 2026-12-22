@@ -43,6 +43,8 @@ Unclear: Vk "failed to download a file" tests.
 - gangnaonline.com (chapters only)
 - ganma.jp (chapters only)
 - comic-walker.com (chapters only)
+- raw.senmanga.com (chapter and series)
+- mangaz (chapter only) 
 - [sankaku](https://forum.sankakucomplex.com/) (original forum website but can only do threads)
 - [sankaku](https://sankaku.app/) (second version of the site that does AI image gen)
 - reddit (uses browser cookies)
@@ -85,7 +87,7 @@ Note: For manga, manhua, and manhwa websites the ripper might be slow to start b
 GirlsOfDesire: Each link goes to a completely different website so a ripper has to be made for dozens if not hundreds of different websites.
 XcartX: Merged with xlecx
 Bato: Shut down
-Tapas: End of service, website is shutting down in March of 2027.
+Tapas: End of service, website is shutting down in March of 2027 (it still downloads, so support will be removed after it's shut down).
 
 ## Testing
 
