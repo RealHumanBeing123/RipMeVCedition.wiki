@@ -66,6 +66,7 @@ Unclear: Vk "failed to download a file" tests.
 - balbums.st/bunkr.cr (single images & galleries [it will try not to overload their servers so it doesn't get cutoff/rate limited])
 - fapello.com (profile and single images)
 - thefap.net (profile and single images)
+- pawoo.net (profile only)
 - leakgallery.com (profile & single posts, but images only due to the website blocking video downloads specifically)
 - picazor.com (profile & single posts, but images only due to the website blocking video downloads specifically)
 - reddxxx.com (community links + single image/video links)
